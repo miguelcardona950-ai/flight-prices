@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-24T00:26:24Z",
+  "updated": "2026-12-01T03:17:57Z",
   "routes": {
     "LAX-HND": {
       "name": "Los Angeles → Tokyo",
@@ -273,6 +273,38 @@
         "depart": "2026-12-24",
         "return": "2026-12-31",
         "offers": 9
+      }
+    },
+    "2026-12-01": {
+      "LAX-HND": {
+        "price": 1376.0,
+        "currency": "USD",
+        "airlines": "UA",
+        "stops": 0,
+        "duration_minutes": 720,
+        "depart": "2026-12-31",
+        "return": "2027-01-07",
+        "offers": 9
+      },
+      "LAX-KEF": {
+        "price": 918.0,
+        "currency": "USD",
+        "airlines": "multi",
+        "stops": 1,
+        "duration_minutes": 815,
+        "depart": "2026-12-31",
+        "return": "2027-01-07",
+        "offers": 10
+      },
+      "LAX-ZRH": {
+        "price": 970.0,
+        "currency": "USD",
+        "airlines": "multi",
+        "stops": 2,
+        "duration_minutes": 1400,
+        "depart": "2026-12-31",
+        "return": "2027-01-07",
+        "offers": 10
       }
     }
   }
